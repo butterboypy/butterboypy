@@ -19,7 +19,7 @@
 - Tools - Python, Sql, Excel, Power Bi, Tableau
 - Libraries - Numpy, Pandas, Matplotlib, Seaborn, Selenium, BeautifulSoup
 - Gen Ai - Chatgpt, Gemini, Copilot, Claude, Grok
-- Cloud - AWS, Snowflake, Azure, GCP, Microsoft Fabric
+- Cloud - AWS, Snowflake, Microsoft Fabric
 - Project Management - Click Up, Notion, Jira
 - Microsoft Office 365, Google Workspace
 - Data Analysis, Data Visualisation, Web Scraping, Data Mining
