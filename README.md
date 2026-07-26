@@ -16,9 +16,7 @@
 
 ## 💻 Tech Stack: 
 
-- Tools - Python, Sql, Excel, Power Bi, Tableau
-- Libraries - Numpy, Pandas, Matplotlib, Seaborn, Selenium, BeautifulSoup
-- Gen Ai - Chatgpt, Gemini, Copilot, Claude, Grok
+- Tools - Python, Sql, Excel, Power Bi, Tableau, Gen-Ai
 - Cloud - AWS, Snowflake, Microsoft Fabric
 - Project Management - Click Up, Notion, Jira
 - Microsoft Office 365, Google Workspace
