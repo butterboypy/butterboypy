@@ -1,7 +1,7 @@
 ## 😼 About Me:
 
 👋 I'm Krish!<br/>
-🍜 Data Analyst building end to end analytical solutions.<br/>
+🍜 Analyst building end to end analytical solutions.<br/>
 💻 I enjoy solving real business problems across different domains.<br/>
 
 <!-- [![Resume](https://img.shields.io/badge/Resume-white?style=for-the-badge&logo=readme&logoColor=black)](YOUR_RESUME_LINK_HERE)-->
@@ -20,7 +20,7 @@
 - Cloud - AWS, Snowflake, Microsoft Fabric
 - Project Management - Click Up, Notion, Jira
 - Microsoft Office 365, Google Workspace
-- Data Analysis, Data Visualisation, Web Scraping, Data Mining
+- Data Analysis, Data Visualisation, Web Scraping, Data Mining, MIS, FP&A
 
 <!-- ![Gen AI](https://img.shields.io/badge/Gen%20AI-white?style=for-the-badge&logo=anthropic&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-white?style=for-the-badge&logo=python&logoColor=black)
