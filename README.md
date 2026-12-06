@@ -16,11 +16,11 @@
 
 ## 💻 Tech Stack: 
 
-- Tools - Python, Sql, Excel, Power Bi, Tableau, Gen-Ai
+- Tools - Python, Sql, Excel, Power Bi, Looker Studio, Gen-Ai
 - Cloud - AWS, Snowflake, Microsoft Fabric
 - Project Management - Click Up, Notion, Jira
 - Microsoft Office 365, Google Workspace
-- Data Analysis, Data Visualisation, Web Scraping, Data Mining, MIS, FP&A
+- Data Analysis, Data Visualisation, Web Scraping, Data Mining, MIS
 
 <!-- ![Gen AI](https://img.shields.io/badge/Gen%20AI-white?style=for-the-badge&logo=anthropic&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-white?style=for-the-badge&logo=python&logoColor=black)
