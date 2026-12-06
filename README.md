@@ -1,7 +1,7 @@
 ## 😼 About Me:
 
 👋 I'm Krish!<br/>
-🍜 Analyst building end to end analytical solutions.<br/>
+🍜 Analyst, building end to end analytical solutions.<br/>
 💻 I enjoy solving real business problems across different domains.<br/>
 
 <!-- [![Resume](https://img.shields.io/badge/Resume-white?style=for-the-badge&logo=readme&logoColor=black)](YOUR_RESUME_LINK_HERE)-->
